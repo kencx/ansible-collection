@@ -5,7 +5,8 @@ port = ssh
 maxretry = 3
 findtime = 60
 
-logpath = /var/log/auth.log 
+backend = systemd
+journalmatch = _SYSTEMD_UNIT=sshd.service
 
 bantime = 1h
 bantime.increment = true
