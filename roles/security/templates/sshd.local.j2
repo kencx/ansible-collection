@@ -5,6 +5,9 @@ port = ssh
 maxretry = 3
 findtime = 60
 
+backend = systemd
+journalmatch = _SYSTEMD_UNIT=sshd.service
+
 bantime = 1h
 bantime.increment = true
 bantime.factor = 24
